@@ -1,0 +1,7 @@
+query getStripeConfig {
+  stripeConfig {
+    publishableKeyTest
+    publishableKeyLive
+    accountId
+  }
+}

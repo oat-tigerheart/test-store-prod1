@@ -1,0 +1,14 @@
+query getMenu {
+  menus(first: 1000) {
+    nodes {
+      name
+      slug
+      locations
+      menuItems(first: 1000) {
+        nodes {
+          ...MenuItem
+        }
+      }
+    }
+  }
+}

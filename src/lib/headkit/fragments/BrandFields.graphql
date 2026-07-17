@@ -1,0 +1,10 @@
+fragment BrandFields on Brand {
+  slug
+  name
+  description
+  uri
+  featured
+  thumbnail
+  databaseId
+  parentDatabaseId
+}

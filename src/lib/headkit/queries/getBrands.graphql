@@ -1,0 +1,29 @@
+query getBrands (
+  $where: RootQueryToBrandConnectionWhereArgs
+  $first: Int
+  $last: Int
+  $after: String
+  $before: String
+){
+  brands (
+    first: $first
+    last: $last
+    after: $after
+    before: $before
+    where: $where
+  ){
+    nodes {
+      ...BrandFields
+      ancestors {
+        nodes {
+          ...BrandFields
+        }
+      }
+      children {
+        nodes {
+          ...BrandFields
+        }
+      }
+    }
+  }
+}
